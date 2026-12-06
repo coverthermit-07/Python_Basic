@@ -6,7 +6,7 @@ A record of studying python basics
 
 ## 커리큘럼
 ### 1 자료형
-* 숫자 자료형
+* [숫자 자료형](https://github.com/coverthermit-07/Python_Basic/blob/main/1-1%EA%B0%95.md)
 * 문자열 자료형
 * Boolean 자료형
 * 변수
